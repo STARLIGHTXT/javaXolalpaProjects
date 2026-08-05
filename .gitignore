@@ -1,0 +1,23 @@
+# Archivos de IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Archivos de Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de compilación Maven / Gradle
+target/
+build/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
